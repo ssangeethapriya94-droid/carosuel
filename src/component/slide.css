@@ -1,0 +1,55 @@
+/* MAIN CAROUSEL */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+}
+
+/* IMAGE */
+.carousel-image {
+  width: 1200px;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  
+}
+
+/* ARROWS COMMON */
+.arrow {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+
+  transform: translateY(-50%);
+  padding: 0 15px;
+  cursor: pointer;
+pointer-events: none;
+  border-radius: 10%;
+  transition: 0.3s;
+  z-index:100;
+}
+
+/* LEFT ARROW */
+.arrleft,.arrrig {
+  background:rgba(0,0,0,0.5);
+  color: red  !important;
+  border: none;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius:100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  pointer-events: auto;
+}
+
+/* HOVER EFFECT */
+.arrleft:hover,.arrrig:hover{
+ background:red imporant !important;
+}
